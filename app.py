@@ -6,9 +6,11 @@ import numpy as np
 import requests
 import streamlit as st
 
-from dotenv import load_dotenv
-
-load_dotenv()
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 
 st.set_page_config(page_title="Fake News Detector", page_icon="📰", layout="centered")
 
